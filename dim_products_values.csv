@@ -1,0 +1,31 @@
+productID,productName,category,vendorID
+10,Sroub M8x20 DIN 933,Spojovaci material,105
+11,Matice M8 DIN 934,Spojovaci material,105
+12,Podlozka M8 DIN 125,Spojovaci material,105
+13,Sroub M10x40 DIN 933,Spojovaci material,105
+14,Vrut do dreva 4x40,Spojovaci material,101
+15,Zavitova tyc M12 1m,Spojovaci material,101
+16,Nyt trhaci 4x10 Al/St,Spojovaci material,105
+17,Podlozka pruzna M10,Spojovaci material,105
+18,Rukavice kombinovane,OOPP,105
+19,Bryle ochranne cire,OOPP,104
+20,Respirator FFP2,OOPP,103
+21,Pracovni obuv S3,OOPP,108
+22,Prilba ochranna bila,OOPP,101
+23,Vesta reflexni zluta,OOPP,105
+24,Sluchatka ochranna,OOPP,101
+25,Vrtak do kovu 6mm,Naradi,101
+26,Vrtak do kovu 10mm,Naradi,108
+27,Klic ockoplochy 13mm,Naradi,107
+28,Sroubovak krizovany PH2,Naradi,105
+29,Gola sada 1/4,Naradi,107
+30,Metr svinovaci 5m,Naradi,104
+31,Klest kombinovane,Naradi,106
+32,Uhluhova bruska 125mm,Naradi,108
+33,Dezinfekce na ruce 5L,Hygiena,104
+34,Mydlo tekute 5L,Hygiena,108
+35,Papirove rucniky ZZ,Hygiena,106
+36,Toaletni papir JUMBO,Hygiena,104
+37,Cistici prostredek univerzal,Hygiena,108
+38,Utierka mikrovlakno,Hygiena,109
+39,Davkovac mydla nerez,Hygiena,109
